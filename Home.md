@@ -7,7 +7,7 @@ Find the Users schema for wavecloud below.
 
 |column name                    |data type                    |details       |
 |-------------------------------|-----------------------------|---------------
-|id                             |integer                      |
+|id                             |integer                      |not null, primary key
 |username                       |string                       |
 |email                          |string                       |
 |password digest                |string                       |
