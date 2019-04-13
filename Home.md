@@ -8,9 +8,9 @@ Find the Users schema for wavecloud below.
 |column name                    |data type                    |details       |
 |-------------------------------|-----------------------------|---------------
 |id                             |integer                      |not null, primary key
-|username                       |string                       |
-|email                          |string                       |
-|password digest                |string                       |
-|session token                  |string                       |
-|update at                      |datetime
-|created at                     |datetime
+|username                       |string                       |not null, indexed
+|email                          |string                       |not null, indexed, unique
+|password digest                |string                       |not null
+|session token                  |string                       |not null, indexed
+|update at                      |datetime                     |not null
+|created at                     |datetime                     |not null
