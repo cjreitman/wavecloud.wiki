@@ -5,12 +5,12 @@ Welcome to the wavecloud wiki!
 
 Find the Users schema for wavecloud below.
 
-|                |column name                    |data type                    |details       |
-|----------------|-------------------------------|-----------------------------|---------------
-|Single backticks|id                             |integer                      |
-|Quotes          |username                       |string                       |
-|Dashes          |email                          |string                       |
-|Single backticks|password digest                |string                       |
-|Quotes          |session token                  |string                       |
-|Dashes          |update at                      |datetime
-|Dashes          |created at                     |datetime
+|column name                    |data type                    |details       |
+|-------------------------------|-----------------------------|---------------
+|id                             |integer                      |
+|username                       |string                       |
+|email                          |string                       |
+|password digest                |string                       |
+|session token                  |string                       |
+|update at                      |datetime
+|created at                     |datetime
