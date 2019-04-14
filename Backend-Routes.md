@@ -2,13 +2,16 @@
 
 StackEdit stores your files in your browser, which means all your files are automatically saved locally and are accessible **offline!**
 
-## HTML
+# HTML
 
 - ```GET / StaticPagesController#root```
 
-## API Endpoints
+# API Endpoints
 
+## Users
 
+- ```GET /api/users``` - returns the user information of displayed chirps and for the User Search feature
+- ```POST /api/users``` - sign up
 
 ## Rename a file
 
