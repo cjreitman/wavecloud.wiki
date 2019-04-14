@@ -12,18 +12,19 @@ The following routes, defined in App, will render components between NavBar and 
 - /
 - ```Splash```
 - ```/login```
-- ```SessionForm```
+   - ```SessionForm```
 - ```/signup```
-- ```SessionForm```
+   - ```SessionForm```
 - ```/feed```
-- ```SongIndex```
-- ```SongIndexItem```
+   - ```SongIndex```
+      - ```SongIndexItem```
 - ```/users/:userId```
-- ```ProfileComponent```
-- ```SongIndex```
-- ```SongIndexItem```
+   - ```ProfileComponent```
+   - ```SongIndex```
+      - ```SongIndexItem```
 - ```/songs/new```
-- ```SongForm```
+   - ```SongForm```
 - ```/songs/:songsId```
-- ```SongShow```
+   - ```SongShow```
 - ```/songs/:songId/edit```
+   - ```SongForm```
