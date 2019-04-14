@@ -32,8 +32,7 @@
 - ```PATCH /api/artists/:id``` - edit an artist
 - ```DELETE /api/artists/:id``` - remove an artist
 
-## Rename a file
+### ```likes```
 
-You can rename the current file by clicking the file name in the navigation bar or by clicking the **Rename** button in the file explorer.
-
-## Delete a file
+- ```POST /api/songs/:song_id/likes``` - like a song
+- ```DELETE /api/songs/:song_id/likes``` - unlike a song
